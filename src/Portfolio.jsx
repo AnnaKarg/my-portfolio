@@ -4,9 +4,9 @@ function Portfolio({ title }) {
   const skills = [
     { cat: "Languages", items: ["JavaScript", "Python", "Java", "HTML5", "CSS3", "SQL"] },
     { cat: "Frontend", items: ["React.js", "CSS", "Tailwind CSS", "Responsive Web Design"] },
-    { cat: "Backend", items: ["FastAPI", "REST APIs", "PHP", "Pydantic", "Bcrypt"] },
+    { cat: "Backend", items: ["FastAPI", "REST APIs", "PHP", "Pydantic", "PyJWT", "Bcrypt"] },
     { cat: "Databases", items: ["PostgreSQL", "MySQL", "SQLite"] },
-    { cat: "Tools & DevOps", items: ["Git", "GitHub", "Docker", "Vercel", "Render", "VS Code"] },
+    { cat: "Tools & DevOps", items: ["Git", "GitHub", "Docker", "Vercel", "Render", "Railway", "VS Code"] },
     { cat: "AI / LLMs", items: ["LangGraph", "LangChain", "LLM Integration", "LangSmith", "Multi-Agent Orchestration"] }
   ];
 
@@ -22,9 +22,9 @@ function Portfolio({ title }) {
     {
       name: "Gamified Calendar Application",
       status: ["Completed"],
-      tech: "React, Tailwind CSS, Python, FastAPI, SQLite, SQLAlchemy, Pydantic, Bcrypt",
+      tech: "React, Tailwind CSS, Python, FastAPI, PostgreSQL (Neon), SQLAlchemy, Pydantic, PyJWT, Bcrypt, Docker, Render",
       desc: "Developed a full-stack, RPG-inspired productivity calendar converting task management into an XP-based progression system. Implemented dynamic drag-and-drop mechanics using HTML5 API.",
-      link: "https://cheerful-integrity-production.up.railway.app"
+      link: "https://gamified-calendar-frontend.onrender.com"
     },
     {
       name: "Online Backgammon Game",
