@@ -14,7 +14,7 @@ function Portfolio({ title }) {
   const projects = [
     {
       name: "AI Python Tutor (Thesis Project)",
-      status: ["In Progress"],
+      status: ["Completed"],
       tech: "Python, FastAPI, LangGraph, LangChain, React, PostgreSQL, LangSmith",
       desc: "Designed and built a multi-agent pipeline (Mentor, Debugger, Assessor) using LangGraph for personalized Python tutoring. Combined deterministic code analysis with LLM-based reasoning to reduce hallucinations.",
       link: "https://my-thesis-nine.vercel.app"
