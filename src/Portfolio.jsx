@@ -44,7 +44,7 @@ function Portfolio({ title }) {
       status: ["Completed"],
       tech: "React.js, CSS3, Vercel",
       desc: "Built a clean personal portfolio web app featuring dark/light mode toggles, global state management, and dynamic bilingual support.",
-      link: "https://my-portfolio-puce-theta-45.vercel.app"
+      link: "https://annakarg.vercel.app"
     }
   ];
 
