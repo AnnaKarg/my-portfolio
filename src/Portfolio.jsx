@@ -4,33 +4,39 @@ function Portfolio({ title }) {
   const skills = [
     { cat: "Languages", items: ["JavaScript", "Python", "Java", "HTML5", "CSS3", "SQL"] },
     { cat: "Frontend", items: ["React.js", "CSS", "Tailwind CSS", "Responsive Web Design"] },
-    { cat: "Backend", items: ["FastAPI", "REST APIs", "PHP", "Pydantic", "PyJWT", "Bcrypt"] },
+    { cat: "Backend", items: ["FastAPI", "REST APIs", "PHP", "Laravel", "Pydantic", "PyJWT", "Bcrypt"] },
     { cat: "Databases", items: ["PostgreSQL", "MySQL", "SQLite"] },
-    { cat: "Tools & DevOps", items: ["Git", "GitHub", "Docker", "Vercel", "Render", "Railway", "VS Code"] },
-    { cat: "AI / LLMs", items: ["LangGraph", "LangChain", "LLM Integration", "LangSmith", "Multi-Agent Orchestration"] }
+    { cat: "Tools & DevOps", items: ["Git", "GitHub", "Docker", "Docker Compose", "Vercel", "Render", "VS Code"] },
+    { cat: "AI / LLMs", items: ["LangGraph", "LangChain", "Groq", "LangSmith", "Multi-Agent Orchestration", "AST Static Analysis"] }
   ];
 
-  // Παίρνουμε τα δεδομένα απευθείας από το επίσημο CV σου
   const projects = [
     {
       name: "AI Python Tutor (Thesis Project)",
       status: ["Completed"],
-      tech: "Python, FastAPI, LangGraph, LangChain, React, PostgreSQL, LangSmith",
-      desc: "Designed and built a multi-agent pipeline (Mentor, Debugger, Assessor) using LangGraph for personalized Python tutoring. Combined deterministic code analysis with LLM-based reasoning to reduce hallucinations.",
+      tech: "Python, FastAPI, LangGraph, LangChain, Groq, React, Monaco Editor, PostgreSQL (Neon), LangSmith",
+      desc: "Designed and built a multi-agent pipeline (Mentor, Debugger, Assessor) using LangGraph for personalized Python tutoring. Combined deterministic static code analysis (AST parsing) with LLM reasoning to verify solutions and prevent hallucinations.",
       link: "https://my-thesis-nine.vercel.app"
     },
     {
       name: "Gamified Calendar Application",
       status: ["Completed"],
-      tech: "React, Tailwind CSS, Python, FastAPI, PostgreSQL (Neon), SQLAlchemy, Pydantic, PyJWT, Bcrypt, Docker, Render",
-      desc: "Developed a full-stack, RPG-inspired productivity calendar converting task management into an XP-based progression system. Implemented dynamic drag-and-drop mechanics using HTML5 API.",
+      tech: "React, Tailwind CSS, Python, FastAPI, PostgreSQL (Neon), SQLAlchemy, Pydantic, PyJWT, Bcrypt, Docker",
+      desc: "Developed a full-stack RPG-inspired productivity calendar featuring XP/leveling, streaks, daily quests, 12 database-driven achievements, and HTML5 drag-and-drop time-boxing, secured with JWT authentication and rate-limited REST APIs.",
       link: "https://gamified-calendar-frontend.onrender.com"
+    },
+    {
+      name: "Weather Forecast Collector",
+      status: ["Completed"],
+      tech: "PHP 8.3, Laravel, PostgreSQL, Docker Compose, Eloquent ORM, REST APIs, Blade",
+      desc: "Built a containerized weather data collection service that schedules daily ingestion of hourly and daily forecasts from multiple external providers (Open-Meteo, WeatherAPI), normalizes payloads via the Strategy Pattern, and serves historical snapshots through a filterable web viewer and rate-limited REST API.",
+      link: "https://github.com/AnnaKarg/Weather-forecast-collector"
     },
     {
       name: "Online Backgammon Game",
       status: ["Team Project", "Completed"],
-      tech: "PHP, MySQL, JavaScript, HTML5, CSS3, REST APIs",
-      desc: "Collaborated in a team environment to engineer a full-stack online board game (Plakoto variant). Built server-side game logic in PHP managing complex calculations and dice algorithms.",
+      tech: "JavaScript, HTML5, CSS3, REST APIs, JSON, PHP, MySQL",
+      desc: "Developed the frontend for a multiplayer online board game (Plakoto variant) in a team project, building an interactive UI for board rendering, dice rolls, piece movements, and asynchronous communication with a RESTful PHP/MySQL backend via JSON payloads and token authentication.",
       link: "https://users.iee.ihu.gr/~iee2021011/"
     },
     {
