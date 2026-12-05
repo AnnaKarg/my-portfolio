@@ -3,7 +3,7 @@
 Live demo of my personalized online CV and project portfolio, built with React.
 
 ## Live Link
-Check out the project here: [https://my-portfolio-puce-theta-45.vercel.app](https://my-portfolio-puce-theta-45.vercel.app)
+Check out the project here: [https://annakarg.vercel.app](https://annakarg.vercel.app)
 
 ---
 
