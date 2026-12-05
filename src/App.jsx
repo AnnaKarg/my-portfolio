@@ -143,7 +143,7 @@ function App() {
         }}
       >
         {activeTab === 'start' && <Start title={t.name} text={t.welcome} startText={t.startText} />}
-        {activeTab === 'about' && <About_Me title={t.about} text={t.aboutMeText} downloadLabel={t.downloadCv} cvFileUrl='/Anna_Kargalidou_CV.pdf' />}
+        {activeTab === 'about' && <About_Me title={t.about} text={t.aboutMeText} downloadLabel={t.downloadCv} cvFileUrl='/CV.pdf' />}
         {activeTab === 'education' && (
           <Education
             title={t.education}
